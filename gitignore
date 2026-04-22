@@ -1,0 +1,27 @@
+# SQL Server files
+*.mdf
+*.ldf
+*.ndf
+
+# Backup files
+*.bak
+*.trn
+
+# SSMS Temp files
+~*.tmp
+
+# User-specific files
+*.suo
+*.user
+
+# Build results
+[Dd]ebug/
+[Rr]elease/
+
+# Database project files
+*.dbmdl
+*.jfm
+
+# Query result files
+*.rpt
+*.csv
